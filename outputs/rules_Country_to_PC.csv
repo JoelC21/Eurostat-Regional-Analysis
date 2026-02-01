@@ -1,0 +1,2 @@
+"rules","support","confidence","coverage","lift","count","leverage","conviction","rule_name","lhs","rhs"
+"{country=UK} => {GDP_intensity_vs_household_and_human_capital_cat=Low}",0.116809116809117,1,0.116809116809117,3,41,0.0778727445394112,Inf,"Country_to_PC_Rule_1: {country=UK} => {GDP_intensity_vs_household_and_human_capital_cat=Low}","country=UK","GDP_intensity_vs_household_and_human_capital_cat=Low"

@@ -1,0 +1,6 @@
+"","Socioeconomic_development_and_inclusion_cat","Labour_productivity_vs_health_and_human_capital_cat","Income_and_output_with_social_inequality_cat","Income_driven_vs_education_based_wellbeing_cat","GDP_intensity_vs_household_and_human_capital_cat"
+"Socioeconomic_development_and_inclusion_cat",1,0.0256410256410256,0.179487179487179,-0.162393162393162,0.0641025641025641
+"Labour_productivity_vs_health_and_human_capital_cat",0.0256410256410256,1,-0.0769230769230769,0.166666666666667,0.0598290598290598
+"Income_and_output_with_social_inequality_cat",0.179487179487179,-0.0769230769230769,1,0.0427350427350427,0.0769230769230769
+"Income_driven_vs_education_based_wellbeing_cat",-0.162393162393162,0.166666666666667,0.0427350427350427,1,-0.0897435897435897
+"GDP_intensity_vs_household_and_human_capital_cat",0.0641025641025641,0.0598290598290598,0.0769230769230769,-0.0897435897435897,1
